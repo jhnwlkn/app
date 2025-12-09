@@ -98,6 +98,12 @@ function AppContent() {
   );
 }
 
+import { ThemeProvider } from "./theme/ThemeProvider";
+
 export default function App() {
-  return <AppContent />;
+  return (
+    <ThemeProvider>
+      <AppContent />
+    </ThemeProvider>
+  );
 }
